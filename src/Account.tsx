@@ -164,7 +164,7 @@ function ListingForm() {
             {t("Choose crop photo", "படத்தைத் தேர்ந்தெடுக்க")}
             <input
               type="file"
-              required={!photo}
+             
               accept="image/png,image/jpeg,image/webp"
               onChange={upload}
               disabled={action.busy}
