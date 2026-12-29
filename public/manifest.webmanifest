@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Uzhavar Link",
+  "short_name": "Uzhavar Link",
+  "description": "Browse dry crops and contact farmers in English or Tamil.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#204d33",
+  "background_color": "#f8faf6",
+  "icons": [
+    {
+      "src": "/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

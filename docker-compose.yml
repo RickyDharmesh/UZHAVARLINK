@@ -1,0 +1,20 @@
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: uzhavarlink
+      MYSQL_USER: uzhavarlink
+      MYSQL_PASSWORD: uzhavarlink
+      MYSQL_ROOT_PASSWORD: local-root-only-change-me
+    ports:
+      - "3308:3306"
+    volumes:
+      - uzhavarlink_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -u root -plocal-root-only-change-me"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+volumes:
+  uzhavarlink_mysql:
